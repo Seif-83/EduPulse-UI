@@ -86,12 +86,14 @@ export default function App() {
       </header>
 
       <div className="roles">
-        <span className="rl">{ui.viewAs}</span>
-        {ROLES.map((r) => (
-          <button key={r} type="button" className={"role" + (r === role ? " on" : "")} onClick={() => pickRole(r)}>
-            {ui.roles[r]}
-          </button>
-        ))}
+        <div className="roles-group">
+          <span className="rl">{ui.viewAs}</span>
+          {ROLES.map((r) => (
+            <button key={r} type="button" className={"role" + (r === role ? " on" : "")} onClick={() => pickRole(r)}>
+              {ui.roles[r]}
+            </button>
+          ))}
+        </div>
         <span className="demo">{ui.demo}</span>
       </div>
 
