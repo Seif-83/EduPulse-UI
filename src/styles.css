@@ -1100,8 +1100,12 @@ table.tt .hd {
   .roles {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 10px;
+  }
+
+  .roles-group {
+    justify-content: flex-start;
   }
 
   .ov-top,
